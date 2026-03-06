@@ -1,0 +1,4 @@
+-- Crea usuarios de ejemplo (genera hashes con tools/hash.php)
+-- Ejemplo:
+-- INSERT INTO usuarios(nombre,email,password_hash,rol) VALUES
+-- ('Admin','admin@unisimon.edu.co','$2y$10$...','admin');

@@ -1,0 +1,25 @@
+:root{
+  --unisimon-primary: #2E8E51;
+  --unisimon-primary-dark: #236C3D;
+}
+.bg-unisimon{
+  background: radial-gradient(900px circle at 10% 10%, rgba(46,142,81,.22), transparent 40%),
+              radial-gradient(900px circle at 90% 20%, rgba(46,142,81,.12), transparent 45%),
+              #f8f9fa;
+}
+.btn-unisimon{
+  background: var(--unisimon-primary);
+  border-color: var(--unisimon-primary);
+  color:#fff;
+}
+.btn-unisimon:hover{
+  background: var(--unisimon-primary-dark);
+  border-color: var(--unisimon-primary-dark);
+  color:#fff;
+}
+
+
+/* Header logo (Unisimón) */
+.unisimon-logo{height:64px;width:auto;}
+.navbar{padding-top:12px;padding-bottom:12px;}
+@media (max-width: 576px){.unisimon-logo{height:48px;}}
